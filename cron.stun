@@ -3,7 +3,7 @@
 set -e -o pipefail
 
 source /etc/profile
-source /usr/local/lib/entrypoint.sh
+source /usr/lib/entrypoint.sh
 
 minecraft_config="${MINECRAFT_CONFIG:?MINECRAFT_CONFIG is required}"
 minecraft_stun="${MINECRAFT_STUN:?MINECRAFT_STUN is required}"
